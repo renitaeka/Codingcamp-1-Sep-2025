@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List - Renita</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <main>
+    <section id="input-section">
+      <h1>TO-DO LIST</h1>
+      <form onsubmit="return false;">
+        <input type="text" id="to-do" class="to-do-input" placeholder="What to do?"><br>
+        <input type="date" id="date" class="date-input">
+        <button type="button" onclick="validateInput();" class="add-button">Add</button>
+      </form>
+    </section>
+
+    <div class="row">
+    <section id="filter-section">
+      <select id="status-filter" onchange="renderTodoList();">
+        <option value="all" selected>All</option>
+        <option value="done">Done</option>
+        <option value="not-done">Not Done</option>
+      </select>
+      <button id="delete-all-btn" onclick="deleteAllToDo();">Delete All</button>
+    </section>
+    </div>
+
+    <section id="list-section">
+      <h3>List of Todo</h3>
+      <ul id="todo-list" class="todo-list">
+        <p>No tasks added yet</p>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Renita's</p>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
